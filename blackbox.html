@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Your Name">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Anthony Laist Whats inside the mystery black box</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+<body> <!--Everything to be displayed in the browser window.-->
+
+<h1>What's in the Mystery Black Box?</h1>
+<h2>CLAIM</h2>
+<p>There are two buckets that tip over when they fill up with with water.</p>
+<h3>EVIDENCE</h3>
+
+<p>Our groups approach to figuring out what's inside the mystery black box was to pour water in and measure how much came out, we tried to find some kind of pattern in the amount of water that came out. However we were unsuccessful. For each trial we did we poured in 1000 mL and measured how much came out, It was kind of random. </p>
+<ul>
+<li>Trial 1-water input-1000mL Output-0<li>
+<li>Trial 2-water input-1000mL Output-790<li>
+<li>Trial 3-water input-1000mL Output-840<li>
+<li>Trial 4-water input-1000mL Output-910<li>
+<li>Trail 5-water input-1000mL Output-1540<li>
+</ul>
+
+<img src="media/IMG_0552.JPG" width="400">
+
+<p>After we took 75 trials we were kind of confused because the data didn't really make sense to us.</p>
+<table>
+	<tr>
+	<th>Trial#</th>
+	<th>Water imput(mL)</th>
+	<th>Water output(mL)</th>
+	</tr>
+	<tr>
+<p>However we did notice how after a lot of water came out of the box there was little to no water that came out after. So with that observation we started brainstorming and we came up with a design where two buckets are in the box and when they fill up water they tip over and the water spills out into a box at the bottom where it drains..</p>
+    <img src="media/IMG_9933.jpeg" "width = 400"
+</body>
+</html>
+
+<img src="media/diagram.gif" "width = 300">
+<img src="media/model.gld" "width = 300".
+<video controls autoplay muted loop playsinline>
+    <source src="media/animation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+<h3>Reasoning</h3>
+<p>In Trial 1 we poured 1,000 mL in and 0 mL came out, which shows that the first bucket needed more than 1000mL to tip over. In the next 4 trials the amount of water that came out each time we poured 1000mL in increased from 790 to 1540, so that shows how the bucket started letting out water until the water that had been building up came out. In conclusion, we think that inside the black box there is a system of buckets that release water as they fill up.<p>
+<h3>Photography with Professional dSLR Cameras</h3>
+<p>We used the rule of thirds to take photos of each other while we worked. We used all three angles when taking pictures, looking up, eye to eye, and Birds Eye view. Me, the digital asset manager, and abdul took most of the photos. We took photos when we were in the process of building our box, testing our box, Making our 2D animation, and during our 3D design on maya.</p> 
+<h3>2D Design & Animation</h3>
+<p>After our testing we started brainstorming ideas of what could be inside the box. Once we came up with our idea of the box we started working in Photoshop with the tablets, After we established our brushes and tools we started drawing. After our initial model of the box was done we started animating it, we had to make a frame by frame animation of the water flowing through what we thought were the internal components of the box.</p>
+<h3>3D Design & Animation in Autodesk Maya</h3>
+<p>We took our 2D design from Photoshop and attempted to design a similar one in 3D in Maya. We learned most of the basic concepts in Maya that we needed to make our black box model. Once using these to make a model we changed the material,  lighting, and rendering to better match our black box model we made in real life. After that we animated a camera, an arrow and a hand to show the path of the water. 
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+<img src="media/model.glb" "width = 300">
